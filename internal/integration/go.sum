@@ -6,8 +6,8 @@ github.com/google/nftables v0.3.1-0.20251119083706-1db35da82052 h1:sPjH7jL29GUpB
 github.com/google/nftables v0.3.1-0.20251119083706-1db35da82052/go.mod h1:rG94e4n789TcldN5fAqkB3qxgOUDo3brNpTlUIo8zgY=
 github.com/jsimonetti/rtnetlink v1.4.2 h1:Df9w9TZ3npHTyDn0Ev9e1uzmN2odmXd0QX+J5GTEn90=
 github.com/jsimonetti/rtnetlink v1.4.2/go.mod h1:92s6LJdE+1iOrw+F2/RO7LYI2Qd8pPpFNNUYW06gcoM=
-github.com/mdlayher/ethtool v0.6.1 h1:fSfcX6EN3yBqcB+vsCnq8hpbIT4vEa7T+BKb0NjT894=
-github.com/mdlayher/ethtool v0.6.1/go.mod h1:ezmdXM273WHGEt1OvaeqvKAkcjw28/dbYYeQuC2aIxQ=
+github.com/mdlayher/ethtool v0.7.0 h1:cZ/so6IXQe8AV1ML2St/iz77ou8tkoMj3qXcmERLhrE=
+github.com/mdlayher/ethtool v0.7.0/go.mod h1:zy+PslWS2FC+l3j1Tc8xtP+/m6XyuQe/va5Dw8+VS14=
 github.com/mdlayher/genetlink v1.4.0 h1:f/Xs7Y2T+GyX9b3dbiUhnLE9InGs5F9RxJ2JwBMl71o=
 github.com/mdlayher/genetlink v1.4.0/go.mod h1:d1hrKr8fwZU2JkcAtQUAzeTrI7nbgQSl+5k1cC0biSA=
 github.com/mdlayher/socket v0.8.0 h1:1lIVvHAs3sT623kPkPDa+I0nLVusskwnpWzp6ZUcNyc=
